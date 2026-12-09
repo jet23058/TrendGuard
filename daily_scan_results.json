@@ -1,8 +1,8 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-08T17:34:29.468739",
+  "updatedAt": "2026-12-09T19:52:33.885255",
   "quoteTime": "2026-12-03T06:46:43.685261",
-  "alertUpdateTime": "2026-12-08T17:34:29.468729",
+  "alertUpdateTime": "2026-12-09T19:52:33.885240",
   "scanType": "livermore_breakout",
   "criteria": {
     "lookbackDays": 20,
@@ -495,14 +495,7 @@
           "ma20": 81.88
         }
       ],
-      "alert": {
-        "type": "disposition",
-        "badge": "處置",
-        "color": "red",
-        "info": "十分盤 (至 115/12/08)",
-        "detail": "期間: 115/12/02～115/12/08\n措施: 人工管制撮合",
-        "is_disposed": true
-      }
+      "alert": null
     },
     {
       "ticker": "6670",
