@@ -1,8 +1,8 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-31T13:49:26.290759",
+  "updatedAt": "2027-01-01T14:25:15.756691",
   "quoteTime": "2026-12-18T13:06:17.378267",
-  "alertUpdateTime": "2026-12-31T13:49:26.290744",
+  "alertUpdateTime": "2027-01-01T14:25:15.756678",
   "scanType": "livermore_breakout",
   "criteria": {
     "lookbackDays": 20,
